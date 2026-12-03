@@ -2,6 +2,8 @@
 
 Puts calculator answers back into the Windows 10 search panel.
 
+![Windows search showing 1,250 × 12 = 15000 in its right-hand pane](docs/screenshot.png)
+
 Press the Windows key, type `45*12`, and the right-hand pane of the search panel shows
 `45 × 12 =` and `540`. It runs in the background with no window and no tray icon, and
 does not need web search turned on.
